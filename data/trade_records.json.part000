@@ -7206,7 +7206,7 @@
     "GeoStatus": 2,
     "FullAddress": "45, Денисовская, Минск",
     "OsmId": 297200061,
-    "DetectStatus": 1,
+    "DetectStatus": 2,
     "AdrLatitude": 53.8736453,
     "AdrLongitude": 27.5773765,
     "Distance": 7
