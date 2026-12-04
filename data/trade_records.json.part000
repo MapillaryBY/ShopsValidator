@@ -52530,7 +52530,7 @@
     "GeoStatus": 2,
     "FullAddress": "1А, Ленинская, Смолевичи, Смолевичский, Минская",
     "OsmId": 3812946392,
-    "DetectStatus": 2,
+    "DetectStatus": 1,
     "AdrLatitude": 54.0284031,
     "AdrLongitude": 28.0867519,
     "Distance": 7
