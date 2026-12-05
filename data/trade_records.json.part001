@@ -74684,7 +74684,7 @@
     "GeoStatus": 2,
     "FullAddress": "14/а, Садовая, Рубель, Столинский, Брестская",
     "OsmId": 649553987,
-    "DetectStatus": 1,
+    "DetectStatus": 2,
     "AdrLatitude": 51.9807718,
     "AdrLongitude": 27.0757078,
     "Distance": 0
