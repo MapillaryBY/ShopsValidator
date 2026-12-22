@@ -154351,7 +154351,7 @@
     "GeoStatus": 2,
     "FullAddress": "8, Старорытаньская, Рытань, Островецкий, Гродненская",
     "OsmId": 4198281393,
-    "DetectStatus": 1,
+    "DetectStatus": 2,
     "AdrLatitude": 54.8456798,
     "AdrLongitude": 25.970022,
     "Distance": 3
