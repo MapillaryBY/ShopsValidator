@@ -54492,7 +54492,7 @@
     "GeoStatus": 2,
     "FullAddress": "1, Садакова, Гродно, Гродненская",
     "OsmId": 373334686,
-    "DetectStatus": 2,
+    "DetectStatus": 1,
     "AdrLatitude": 53.6295329,
     "AdrLongitude": 23.8549656,
     "Distance": 3
