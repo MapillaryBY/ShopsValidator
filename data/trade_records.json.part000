@@ -47553,7 +47553,7 @@
     "GeoStatus": 2,
     "FullAddress": "82а, Я Купалы, Гродно, Гродненская",
     "OsmId": 225203950,
-    "DetectStatus": 2,
+    "DetectStatus": 1,
     "AdrLatitude": 53.6542639,
     "AdrLongitude": 23.8497035,
     "Distance": 43
