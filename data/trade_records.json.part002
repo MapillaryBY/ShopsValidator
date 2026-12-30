@@ -135629,7 +135629,7 @@
     "GeoStatus": 2,
     "FullAddress": "23, Советская, Краковка, Ошмянский, Гродненская",
     "OsmId": 4338732089,
-    "DetectStatus": 2,
+    "DetectStatus": 3,
     "AdrLatitude": 54.4420916,
     "AdrLongitude": 25.991321,
     "Distance": 0
@@ -135675,10 +135675,12 @@
     "am": "",
     "an": "191002",
     "ao": "06.02.2015",
-    "Latitude": 54.4379706,
-    "Longitude": 25.9777676,
+    "Latitude": 54.43797062528515,
+    "Longitude": 25.97776761328851,
     "GeoStatus": 2,
     "FullAddress": "1, Интернациональная, Краковка, Ошмянский, Гродненская",
+    "OsmId": 829894409,
+    "DetectStatus": 3,
     "AdrLatitude": 54.4379706,
     "AdrLongitude": 25.9777676
   },
@@ -307461,8 +307463,4 @@
     "ac": "",
     "ad": "",
     "ae": "",
-    "af": "",
-    "ag": "",
-    "ah": "",
-    "ai": "",
-    "aj": 
+    "

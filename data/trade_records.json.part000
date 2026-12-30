@@ -45813,7 +45813,7 @@
     "GeoStatus": 2,
     "FullAddress": "120А, Я.Коласа, Сморгонь, Сморгонский, Гродненская",
     "OsmId": 229948625,
-    "DetectStatus": 2,
+    "DetectStatus": 1,
     "AdrLatitude": 54.4728453,
     "AdrLongitude": 26.4163901,
     "Distance": 1
