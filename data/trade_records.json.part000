@@ -56991,7 +56991,7 @@
     "GeoStatus": 2,
     "FullAddress": "4, Борунская, Гольшаны, Ошмянский, Гродненская",
     "OsmId": 300916139,
-    "DetectStatus": 2,
+    "DetectStatus": 1,
     "AdrLatitude": 54.2572694,
     "AdrLongitude": 26.012055,
     "Distance": 0
